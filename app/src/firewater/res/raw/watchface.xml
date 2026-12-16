@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450">
+  <Scene backgroundColor="#FF000000">
+    <PartImage x="0" y="0" width="450" height="450">
+      <Image resource="bg" />
+    </PartImage>
+    <PartText x="75" y="72" width="300" height="45">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="30" weight="BOLD" color="#FFFFFFFF">
+          <Template>%s %d<Parameter expression="[DAY_OF_WEEK_S]" /><Parameter expression="[DAY]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <DigitalClock x="25" y="125" width="400" height="170">
+      <TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="110" weight="BOLD" color="#FFFFFFFF" />
+      </TimeText>
+    </DigitalClock>
+    <PartText x="125" y="300" width="200" height="44">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="28" weight="BOLD" color="#FFFFFFFF">
+          <Template>%d%%<Parameter expression="[BATTERY_PERCENT]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+  </Scene>
+</WatchFace>

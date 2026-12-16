@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Scene backgroundColor="#FF000000">
+    <PartImage x="0" y="0" width="450" height="450">
+      <Image resource="dial" />
+    </PartImage>
+    <PartText x="88" y="108" width="80" height="40">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="24" weight="BOLD" color="#FFFF9500">
+          <Template>%d%%<Parameter expression="[BATTERY_PERCENT]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="282" y="108" width="80" height="40">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="28" weight="BOLD" color="#FF0ADAF0">
+          <Template>%d<Parameter expression="[DAY]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="88" y="302" width="80" height="40">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="22" weight="BOLD" color="#FF3CDC64">
+          <Template>%s<Parameter expression="[DAY_OF_WEEK_S]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="282" y="302" width="80" height="40">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="22" weight="BOLD" color="#FFFF3C78">
+          <Template>%s<Parameter expression="[MONTH_S]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <AnalogClock x="0" y="0" width="450" height="450">
+      <HourHand resource="hour_hand" x="216" y="110" width="18" height="135" pivotX="0.5" pivotY="0.8519" />
+      <MinuteHand resource="minute_hand" x="219" y="50" width="13" height="195" pivotX="0.5" pivotY="0.8974" />
+      <SecondHand resource="second_hand" x="222" y="55" width="6" height="210" pivotX="0.5" pivotY="0.8095" />
+    </AnalogClock>
+  </Scene>
+</WatchFace>

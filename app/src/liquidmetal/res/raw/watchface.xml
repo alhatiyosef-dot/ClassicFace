@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450">
+  <Metadata key="CLOCK_TYPE" value="ANALOG" />
+  <Scene backgroundColor="#FF000000">
+    <PartImage x="0" y="0" width="450" height="450">
+      <Image resource="dial" />
+    </PartImage>
+    <PartText x="125" y="132" width="200" height="40">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="24" weight="BOLD" color="#FF1E1E24">
+          <Template>%s %d<Parameter expression="[DAY_OF_WEEK_S]" /><Parameter expression="[DAY]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <AnalogClock x="0" y="0" width="450" height="450">
+      <HourHand resource="hour_hand" x="214" y="100" width="22" height="145" pivotX="0.5" pivotY="0.8621" />
+      <MinuteHand resource="minute_hand" x="218" y="40" width="15" height="205" pivotX="0.5" pivotY="0.9024" />
+      <SecondHand resource="second_hand" x="222" y="45" width="6" height="225" pivotX="0.5" pivotY="0.8000" />
+    </AnalogClock>
+  </Scene>
+</WatchFace>

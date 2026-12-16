@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450">
+  <Scene backgroundColor="#FF000000">
+    <PartImage x="0" y="0" width="450" height="450">
+      <Image resource="panels" />
+    </PartImage>
+    <DigitalClock x="25" y="45" width="400" height="150">
+      <TimeText format="hh:mm" hourFormat="SYNC_TO_DEVICE" align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="100" weight="BOLD" color="#FFFFFFFF" />
+      </TimeText>
+    </DigitalClock>
+    <PartText x="40" y="225" width="370" height="50">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="34" weight="BOLD" color="#FFFF9500">
+          <Template>%s %d<Parameter expression="[DAY_OF_WEEK_S]" /><Parameter expression="[DAY]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="40" y="312" width="175" height="50">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="34" weight="BOLD" color="#FF0ADAF0">
+          <Template>%d%%<Parameter expression="[BATTERY_PERCENT]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+    <PartText x="235" y="312" width="175" height="50">
+      <Text align="CENTER">
+        <Font family="SYNC_TO_DEVICE" size="34" weight="BOLD" color="#FF3CDC64">
+          <Template>%s<Parameter expression="[MONTH_S]" /></Template>
+        </Font>
+      </Text>
+    </PartText>
+  </Scene>
+</WatchFace>
